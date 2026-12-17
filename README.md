@@ -46,16 +46,21 @@ This process is time-consuming and repetitive. This project uses UiPath to autom
 - Visual Basic Expressions
 - Robotic Process Automation (RPA)
 
-##  Project Structure
+## Project Structure
 
 ```text
-CollegeFeeAutomation/
+College-Fee-Payment-Automation/
 │
 ├── Main.xaml
 ├── project.json
 ├── College_Fee_Payment_Dummy_Data.xlsx
 ├── README.md
-└── .gitignore
+│
+└── Screenshots/
+    ├── AutomatedGmail.png
+    ├── ExcelSheetAfter.png
+    ├── ExcelsheetBefore.png
+    └── Workflow.jpg
 ```
 
 ##  Sample Dataset
